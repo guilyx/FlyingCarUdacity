@@ -31,8 +31,13 @@
 
 
 
+## Learn from this project
+
+[docs/LEARNING.md](docs/LEARNING.md): flashcards on cascaded PID with feed-forward, the EKF predict/update loop, grid A* and path pruning, plus three real bugs to fix.
+
 ## Table of Contents
 
+* [Learn from this project](#learn-from-this-project)
 * [About the Project](#about-the-project)
 * [Setup](#setup)
 * [Run](#run)
